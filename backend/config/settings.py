@@ -13,7 +13,7 @@ def env_list(name, default=""):
 
 
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-insecure-key")
-DEBUG = os.getenv("DEBUG", "True") == "True"
+DEBUG = os.getenv("DEBUG", "False") == "True"
 ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1")
 
 INSTALLED_APPS = [
